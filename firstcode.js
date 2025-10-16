@@ -1,0 +1,12 @@
+console.log("Hello Everyone");
+var firstName='Rekha';
+var companyName='Freshworks';
+var mobileNumber=9876543210;
+var isAutomation=true;
+var hasPlaywright;
+console.log("The types of following variables as follow:");
+console.log("firstName:",typeof(firstName));
+console.log("companyName:",typeof(companyName));
+console.log("mobileNumber:",typeof(mobileNumber));
+console.log("isAutomation:",typeof(isAutomation));
+console.log("hasPlaywright:",typeof(hasPlaywright));
